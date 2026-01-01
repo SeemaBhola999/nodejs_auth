@@ -1,0 +1,4 @@
+node_modules/
+.env
+*.log
+enc_dec.php
